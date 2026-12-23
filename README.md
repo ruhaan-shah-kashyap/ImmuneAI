@@ -53,9 +53,27 @@ The development history will document methodological changes, experiments, findi
 
 The Version 8 science fair research archive has been frozen.
 
-Repository documentation and research materials are being prepared and verified before public release.
+Selected research documentation and figures are publicly available. The complete Version 8 research archive remains preserved separately.
 
 Future experimental development will remain separate from the frozen science fair research archive.
+
+## Selected Research Figures
+
+### Research Framework
+
+![Research Framework](results/figures/Figure_01_Research_Framework.png)
+
+### Cohort Distribution
+
+![Cohort Distribution](results/figures/Figure_03_Final_Cohort_Distribution.png)
+
+### Cross-Validation Design
+
+![Cross-Validation Design](results/figures/Figure_06_Cross_Validation_Design.png)
+
+### Primary Log-Loss Comparison
+
+![Primary Log-Loss Comparison](results/figures/Figure_07_Primary_LogLoss_Comparison.png)
 
 ## Reproducibility
 
