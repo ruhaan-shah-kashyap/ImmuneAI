@@ -1,11 +1,11 @@
-
 cff-version: 1.2.0
 message: "If you use this project, please cite it as follows."
-title: "ImmuneAI"
+title: "ImmuneAI: Computational Research on Molecular Predictors of Cancer Immunotherapy Response"
 type: software
 authors:
-  - family-names: Kashyap
-    given-names: Ruhaan Shah
-version: 1.0.0
+  - family-names: "Shah Kashyap"
+    given-names: "Ruhaan"
+version: 8.0.0
 date-released: 2026-12-23
+doi: "10.5281/zenodo.25558844"
 url: "https://github.com/ruhaan-shah-kashyap/ImmuneAI"
