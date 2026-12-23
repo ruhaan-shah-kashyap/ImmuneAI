@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this project when referencing its research."
+title: "ImmuneAI"
+authors:
+  - family-names: "Shah Kashyap"
+    given-names: "Ruhaan"
+version: "8.0.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/ruhaan-shah-kashyap/ImmuneAI"
+type: software
