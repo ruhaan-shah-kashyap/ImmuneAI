@@ -23,7 +23,7 @@ Each version summary describes:
 | V4 | Expanded biological features and validation design |
 | V5 | Exploratory model-family benchmarking |
 | V6 | Prespecified elastic-net modeling and uncertainty analysis |
-| V7 | Advanced architectures, multicohort integration, and robustness experiments |
+| V7 | Multi-cohort modeling, missingness robustness, and gene-level sensitivity |
 | V8 | Frozen research archive and final statistical validation |
 
 ## Research integrity
