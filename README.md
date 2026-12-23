@@ -78,6 +78,17 @@ Future experimental development will remain separate from the frozen science fai
 ## Reproducibility
 
 This project emphasizes transparency in methodology, validation procedures, model development, and research artifact integrity.
+## Citation and Archive
+
+The Version 8.0.0 research documentation release is archived on Zenodo.
+
+**DOI:** [10.5281/zenodo.25558844](https://doi.org/10.5281/zenodo.25558844)
+
+**Citation:**
+
+Shah Kashyap, R. (2026). *ImmuneAI: Computational Research on Molecular Predictors of Cancer Immunotherapy Response* (Version 8.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25558844
+
+The archived release is preserved as a version-specific research record. Future experimental development is separate from the frozen Version 8 research.
 
 ## Disclaimer
 
