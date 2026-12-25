@@ -56,6 +56,8 @@ This document chronicles the significant research milestones of ImmuneAI.
 - Statistical validation and decomposition.
 - Verification of research reproducibility and integrity.
 
+- Public release of frozen GRFS statistical validation and decomposition summaries.
+
 **The Version 8 science fair research archive was frozen on December 23, 2026.**
 
 ## Future Development

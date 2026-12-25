@@ -75,6 +75,17 @@ Future experimental development will remain separate from the frozen science fai
 
 ![Primary Log-Loss Comparison](results/figures/Figure_07_Primary_LogLoss_Comparison.png)
 
+## V8 GRFS Statistical Validation
+
+The frozen V8 GRFS analysis evaluated 234 development-cohort patients using 50 repetitions of five-fold cross-validation, comprising 250 verified fold checkpoints.
+
+Within-patient conditional ablation effects exceeded batch-relative effects in all 234 patients.
+
+- [Integrated statistical validation](results/V8_GRFS/GRFS_FINAL_INTEGRATED_VALIDATION.json)
+- [Decomposition summary](results/V8_GRFS/DECOMPOSITION_SUMMARY.json)
+
+These findings describe model sensitivity within the development cohort. They do not establish causality, independent external validation, clinical utility, or superiority over TMB or PD-L1.
+
 ## Reproducibility
 
 This project emphasizes transparency in methodology, validation procedures, model development, and research artifact integrity.
