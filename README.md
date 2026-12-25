@@ -1,97 +1,79 @@
 # ImmuneAI
 
-**Transcriptomic Machine Learning for Cancer Immunotherapy Response Prediction**
+**A student research project using machine learning to study cancer immunotherapy response**
 
----
+ImmuneAI is my independent computational research project. I'm investigating whether gene-expression data from tumors can provide useful information about a patient's response to immunotherapy, beyond established biomarkers such as PD-L1 and tumor mutational burden (TMB).
 
-## Project Description
+The project uses public molecular and clinical datasets, biologically informed features, machine-learning models, and statistical validation. A major part of the work is checking whether findings hold up across independent patient cohorts.
 
-ImmuneAI is an independent computational research study testing the hypothesis that tumor gene expression can provide predictive information about cancer immunotherapy response beyond established biomarkers.
+## Research question
 
-The project explores biologically informed machine learning, statistical validation, and generalizability across independent clinical datasets.
+> Can a tumor's molecular expression profile provide predictive information about immunotherapy response beyond established biomarkers such as PD-L1 and TMB?
 
-## Research Question
+## What I'm trying to evaluate
 
-> Does a tumor's molecular expression profile provide predictive information about immunotherapy response beyond established biomarkers such as PD-L1 and tumor mutational burden (TMB)?
+- Which gene-expression patterns are associated with immunotherapy response?
+- Whether biologically informed features are useful for prediction.
+- How the models compare with conventional biomarkers.
+- Whether performance generalizes across independent patient cohorts.
+- How robust the results are and where possible bias may enter.
 
-## Research Objectives
+## Methods
 
-- Identify transcriptomic predictors of immunotherapy response.
-- Evaluate biologically informed feature representations.
-- Compare predictive performance against conventional biomarkers.
-- Assess generalizability across independent patient cohorts.
-- Evaluate model robustness and potential sources of bias.
+The project uses publicly available molecular and clinical datasets, pathway-informed feature engineering, machine-learning classification, cross-validation, independent-cohort validation, statistical benchmarking, and reproducibility checks.
 
-## Methods and Approaches
+## Project history and current status
 
-- Publicly available molecular and clinical datasets
-- Pathway-informed feature engineering
-- Machine learning classification
-- Cross-validation and independent cohort validation
-- Statistical performance benchmarking
-- Research integrity and reproducibility verification
+ImmuneAI has gone through several experimental versions, from early baseline models through Version 8.
 
-## Project History
+**Current milestone: Version 8 — Frozen Science Fair Research.**
 
-ImmuneAI has undergone several experimental iterations, from initial baseline models through Version 8.
+The V8 science-fair research archive is frozen. Selected documentation and figures are available in this repository, while the complete V8 archive is preserved separately. Any future experiments will stay separate from this frozen research version.
 
-The development history will document methodological changes, experiments, findings, limitations, and validation procedures.
+## Repository structure
 
-## Repository Structure
-
-| Directory | Description |
-| :--- | :--- |
+| Folder | Contents |
+|---|---|
 | `models/` | Model implementations |
-| `notebooks/` | Research Jupyter notebooks |
+| `notebooks/` | Research notebooks |
 | `results/` | Experimental results |
-| `docs/` | Methodology and research documentation |
+| `docs/` | Methods and research documentation |
 | `data/` | Dataset references and access information |
 
-## Research Status
+## Selected research figures
 
-**Current milestone: Version 8 — Frozen Science Fair Research**
-
-The Version 8 science fair research archive has been frozen.
-
-Selected research documentation and figures are publicly available. The complete Version 8 research archive remains preserved separately.
-
-Future experimental development will remain separate from the frozen science fair research archive.
-
-## Selected Research Figures
-
-### Research Framework
+### Research framework
 
 ![Research Framework](results/figures/Figure_01_Research_Framework.png)
 
-### Cohort Distribution
+### Cohort distribution
 
 ![Cohort Distribution](results/figures/Figure_03_Final_Cohort_Distribution.png)
 
-### Cross-Validation Design
+### Cross-validation design
 
 ![Cross-Validation Design](results/figures/Figure_06_Cross_Validation_Design.png)
 
-### Primary Log-Loss Comparison
+### Primary log-loss comparison
 
 ![Primary Log-Loss Comparison](results/figures/Figure_07_Primary_LogLoss_Comparison.png)
 
-## V8 GRFS Statistical Validation
+## V8 GRFS statistical validation
 
-The frozen V8 GRFS analysis evaluated 234 development-cohort patients using 50 repetitions of five-fold cross-validation, comprising 250 verified fold checkpoints.
+The frozen V8 GRFS analysis included 234 patients in the development cohort. It used 50 repetitions of five-fold cross-validation, giving 250 verified fold checkpoints.
 
-Within-patient conditional ablation effects exceeded batch-relative effects in all 234 patients.
+Within-patient conditional ablation effects were larger than batch-relative effects in all 234 patients.
 
 - [Integrated statistical validation](results/V8_GRFS/GRFS_FINAL_INTEGRATED_VALIDATION.json)
 - [Decomposition summary](results/V8_GRFS/DECOMPOSITION_SUMMARY.json)
 
-These findings describe model sensitivity within the development cohort. They do not establish causality, independent external validation, clinical utility, or superiority over TMB or PD-L1.
+These findings describe model sensitivity within the development cohort. They do **not** establish causality, independent external validation, clinical usefulness, or superiority over TMB or PD-L1.
 
-## Reproducibility
+## Reproducibility, citation, and archive
 
-This project emphasizes transparency in methodology, validation procedures, model development, and research artifact integrity.
-## Citation and Archive
+The project is intended to make its methods, validation procedures, and research artifacts traceable.
 
-The Version 8.0.0 research documentation release is archived on Zenodo.
+The Version 8.0.0 research documentation is archived on Zenodo.
 
 **DOI:** [10.5281/zenodo.25558844](https://doi.org/10.5281/zenodo.25558844)
 
@@ -99,13 +81,11 @@ The Version 8.0.0 research documentation release is archived on Zenodo.
 
 Shah Kashyap, R. (2026). *ImmuneAI: Computational Research on Molecular Predictors of Cancer Immunotherapy Response* (Version 8.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25558844
 
-The archived release is preserved as a version-specific research record. Future experimental development is separate from the frozen Version 8 research.
+The Zenodo record is the archive for Version 8.0.0. Future experimental work is separate from the frozen V8 research.
 
 ## Disclaimer
 
-ImmuneAI is an experimental research project. It is not a clinically validated medical device and should not be used for clinical diagnosis or treatment decisions.
-
----
+ImmuneAI is an experimental research project, not a clinically validated medical device. It must not be used for clinical diagnosis or treatment decisions.
 
 ## Author
 
