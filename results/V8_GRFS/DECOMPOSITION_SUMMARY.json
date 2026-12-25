@@ -1,0 +1,31 @@
+{
+  "protocol": "GRAND_V_GRFS_WITHIN_BATCH_DECOMPOSITION",
+  "model": "PATHWAY_ANCHORED_J",
+  "patients": 234,
+  "genes": 74,
+  "repeats": 50,
+  "folds": 250,
+  "pathway_features": 22,
+  "within_feature_indices": [
+    0,
+    10
+  ],
+  "batch_feature_indices": [
+    11,
+    21
+  ],
+  "interpretation": "Conditional feature-block ablations. Within and batch effects are not additive contributions.",
+  "maximum_fold_baseline_parity_error": 2.220446049250313e-16,
+  "maximum_combined_patient_GRFS_difference": 2.6020852139652106e-18,
+  "mean_combined_patient_GRFS_difference": 4.0588081328944525e-19,
+  "combined_parity_pass": true,
+  "mean_within_patient_GRFS": 0.002028333244051897,
+  "median_within_patient_GRFS": 0.0019898499810169674,
+  "mean_batch_relative_GRFS": 0.0004306101500150751,
+  "median_batch_relative_GRFS": 0.00041228251142071235,
+  "mean_combined_GRFS": 0.0022053655554384495,
+  "original_mean_GRFS": 0.0022053655554384495,
+  "elapsed_seconds": 458.6418089866638,
+  "external_validation": false,
+  "clinical_utility_established": false
+}
