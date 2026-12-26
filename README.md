@@ -95,5 +95,5 @@ ImmuneAI is an experimental research project. It has not been clinically validat
 
 ## Author
 
-**Ruhaan Shah Kashyap**  
+**Ruhaan S. Kashyap**  
 Independent Student Researcher
