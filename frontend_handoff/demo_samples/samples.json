@@ -1,0 +1,12 @@
+[
+  {
+    "sample_id": "DEMO_001",
+    "label": "Synthetic example A",
+    "synthetic": true
+  },
+  {
+    "sample_id": "DEMO_002",
+    "label": "Synthetic example B",
+    "synthetic": true
+  }
+]

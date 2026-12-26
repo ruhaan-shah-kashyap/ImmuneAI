@@ -1,0 +1,2 @@
+# Offline requirements
+Bundle all JSON, images, fonts, scripts and chart libraries locally. No CDN, analytics, remote APIs or authentication at judging. Run on localhost or a packaged static build; document launch command and dependencies. Mock adapter reads local fixtures. Test after disconnecting Wi-Fi and restarting browser. Provide reset and fallback static figures. Keep a physical exhibit as primary presentation; confirm current fair rules and judge interaction permissions. Do not display external URLs or QR codes in exhibit mode.
