@@ -1,0 +1,85 @@
+{
+  "protocol": "GRFS_FINAL_INTEGRATED_VALIDATION",
+  "source_protocol": "GRAND_V_GRFS_WITHIN_BATCH_DECOMPOSITION",
+  "model": "PATHWAY_ANCHORED_J",
+  "seed": 20261223,
+  "patients": 234,
+  "genes": 74,
+  "repeats": 50,
+  "folds": 250,
+  "checkpoints_verified": 250,
+  "fold_audit_rows": 250,
+  "model_audit_rows": 750,
+  "validation_coverage_pass": true,
+  "checkpoint_integrity_pass": true,
+  "maximum_checkpoint_baseline_parity_error": 0.0,
+  "maximum_patient_combined_reconstruction_error": 2.6020852139652106e-18,
+  "combined_reconstruction_pass": true,
+  "within_patient": {
+    "mean": 0.002028333244051897,
+    "median": 0.0019898499810169674,
+    "std": 0.0007942466259048276
+  },
+  "batch_relative": {
+    "mean": 0.0004306101500150751,
+    "median": 0.00041228251142071235,
+    "std": 0.00018750747410652013
+  },
+  "paired_comparison": {
+    "mean_within_minus_batch": 0.0015977230940368216,
+    "median_within_minus_batch": 0.0015823612869134405,
+    "bootstrap_95_percentile_CI": [
+      0.001517655266067601,
+      0.0016800700207908546
+    ],
+    "bootstrap_resamples": 20000,
+    "paired_sign_flip_permutation_p": 4.999750012499375e-05,
+    "permutations": 20000,
+    "fraction_patients_with_within_greater_than_batch": 1.0,
+    "spearman_within_vs_batch": 0.8805906965527094,
+    "spearman_p": 3.3727344890207296e-77
+  },
+  "response_stratified": {
+    "responders": {
+      "n": 61,
+      "mean_within": 0.002369566382486949,
+      "mean_batch": 0.0005113154041454602,
+      "mean_paired_difference": 0.0018582509783414878,
+      "median_paired_difference": 0.0018712259928376084,
+      "within_greater_fraction": 1.0
+    },
+    "nonresponders": {
+      "n": 173,
+      "mean_within": 0.00190801404495052,
+      "mean_batch": 0.0004021533841078294,
+      "mean_paired_difference": 0.0015058606608426906,
+      "median_paired_difference": 0.0014720257236664994,
+      "within_greater_fraction": 1.0
+    }
+  },
+  "descriptive_associations": {
+    "within_vs_mean_oof_prediction": {
+      "spearman_rho": 0.9346281454216806,
+      "p": 3.788476645279524e-106
+    },
+    "batch_vs_mean_oof_prediction": {
+      "spearman_rho": 0.8431352715710311,
+      "p": 1.8951806244136842e-64
+    },
+    "within_vs_response": {
+      "spearman_rho": 0.2650882966064471,
+      "p": 4.007054241942149e-05
+    },
+    "batch_vs_response": {
+      "spearman_rho": 0.2649441877200071,
+      "p": 4.047409519780675e-05
+    }
+  },
+  "interpretation_limits": [
+    "Within and batch feature-block ablations are conditional effects, not additive contributions.",
+    "Patient-level bootstrap and permutation inference are within this development cohort.",
+    "Repeated cross-validation predictions do not constitute independent external validation.",
+    "Associations do not establish causality or clinical utility.",
+    "No claim of superiority over TMB or PD-L1 is made by this decomposition."
+  ]
+}
